@@ -1,0 +1,10 @@
+# Timesheet Automation Dependencies
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+pandas>=1.5.0
+openpyxl>=3.1.0
+
+# Optional dependencies for enhanced functionality
+# Uncomment if you need these features:
+# xlrd>=2.0.0  # For reading older Excel files
+# chromedriver-autoinstaller>=0.6.0  # For automatic ChromeDriver management

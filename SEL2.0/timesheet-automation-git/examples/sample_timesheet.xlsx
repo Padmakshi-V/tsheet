@@ -1,0 +1,5 @@
+date,start_time,end_time,hours,description
+10/09/2025,08:00 AM,09:00 AM,1.00,"Bug fixes and testing"
+10/09/2025,09:00 AM,09:40 AM,0.67,"Code review and documentation"
+10/09/2025,10:00 AM,12:00 PM,2.00,"Feature development"
+10/09/2025,01:00 PM,05:00 PM,4.00,"Project planning and meetings"
